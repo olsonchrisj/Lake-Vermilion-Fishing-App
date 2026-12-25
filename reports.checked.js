@@ -2,16 +2,14 @@
 // (unlike reports.auto.js, which only changes when new report content is found).
 // Use this to confirm the daily refresh actually ran, independent of whether
 // either guide had posted anything new.
-const REPORTS_CHECKED_AT = "2026-12-24T18:29:59.806Z";
+const REPORTS_CHECKED_AT = "2026-12-25T18:31:25.165Z";
 const REPORTS_CHECK_STATUS = [
   {
     "source": "Fishing with Z",
-    "ok": false,
-    "error": "pattern not found"
+    "ok": true
   },
   {
     "source": "Patriot Guide Service",
-    "ok": false,
-    "error": "pattern not found"
+    "ok": true
   }
 ];
