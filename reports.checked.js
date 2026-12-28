@@ -2,7 +2,7 @@
 // (unlike reports.auto.js, which only changes when new report content is found).
 // Use this to confirm the daily refresh actually ran, independent of whether
 // either guide had posted anything new.
-const REPORTS_CHECKED_AT = "2026-12-27T17:54:24.398Z";
+const REPORTS_CHECKED_AT = "2026-12-28T22:10:37.474Z";
 const REPORTS_CHECK_STATUS = [
   {
     "source": "Fishing with Z",
